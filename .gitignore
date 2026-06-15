@@ -1,0 +1,56 @@
+# Overtake — Speed Tracker & Trip Ranking App
+# SPDX-License-Identifier: UNLICENSED
+
+# Environment files
+.env
+.env.*
+!.env.example
+backend/.env
+backend/.env.*
+!backend/.env.example
+
+# IDEs and Editors
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Sensitive credentials & keys
+*.keystore
+*.jks
+*.p12
+*.pem
+*.key
+*credentials*.json
+*creds*.json
+*service-account*.json
+secrets/
+
+# Go build & test artifacts
+*.test
+*.out
+__debug_bin
+debug
+backend/server
+
+# Local OSRM data downloads
+var/osrm/
+*.pbf
+
+# Kiro specs
+.kiro/
+
+# Project documentation and roadmap markdown files
+requirements.md
+tasks.md
+Implementation_plan.md
+Agents.md
+walkthrough.md
